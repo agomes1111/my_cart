@@ -6,15 +6,32 @@
     android:layout_width="match_parent"
     android:layout_height="match_parent"
     android:orientation="vertical"
-    android:gravity="center"
+    android:gravity="start"
     android:background="@color/design_default_color_primary_dark"
     tools:context=".modules.home.HomeActivity">
 
     <TextView
-        android:layout_width="wrap_content"
-        android:layout_height="wrap_content"
+        android:layout_width="match_parent"
+        android:layout_height="100dp"
         android:gravity="center_vertical"
-        android:textSize="100dp"
-        android:text="Home"/>
+        android:textSize="50dp"
+        android:textColor="@color/white"
+        android:text="myCart"/>
+
+    <LinearLayout
+        android:id="@+id/my_list_container"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:background="@color/white"
+        android:orientation="vertical">
+<!--        items go here-->
+        <ImageView
+            android:id="@+id/my_list_icon"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:src="@drawable/ic_launcher_foreground"
+            android:background="@color/design_default_color_primary_dark"/>
+    </LinearLayout>
+
 
 </LinearLayout>
